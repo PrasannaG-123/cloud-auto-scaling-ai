@@ -1,7 +1,14 @@
-node_modules/
-.vscode/
+# Python
 __pycache__/
+*.pyc
 venv/
-.env
-dist/
+
+# Node
+node_modules/
 build/
+
+# Env files
+.env
+
+# OS
+.DS_Store
